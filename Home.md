@@ -1,1 +1,5 @@
 Welcome to the seniorproject wiki!
+
+Huy
+
+[Picture upload to Imgur Tutorials](https://github.com/nsyncCSUS/seniorproject/wiki/Picture-upload-Tutorials-for-Imgur-and-ng-file-upload(angular-mod))
