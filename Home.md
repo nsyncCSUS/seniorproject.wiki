@@ -1,5 +1,8 @@
 Welcome to the seniorproject wiki!
 
+General
+[Diffmerge: visual merge conflict tool](https://github.com/nsyncCSUS/seniorproject/wiki/%5BTuT%5D-DiffMerge:-merge-conflict-visual-tool)
+
 Huy
 
 [Picture upload to Imgur Tutorials](https://github.com/nsyncCSUS/seniorproject/wiki/Picture-upload-Tutorials-for-Imgur-and-ng-file-upload(angular-mod))
