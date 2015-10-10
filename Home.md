@@ -4,7 +4,7 @@ General
 
 [Diffmerge: visual merge conflict tool](https://github.com/nsyncCSUS/seniorproject/wiki/%5BTuT%5D-DiffMerge:-merge-conflict-visual-tool)
 
-Huy
+Huy Le
 
 [Picture upload to Imgur Tutorials](https://github.com/nsyncCSUS/seniorproject/wiki/%5BTuT%5D-Picture-upload-for-Imgur-and-ng-file-upload(angular-mod))
 
