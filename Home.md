@@ -9,3 +9,5 @@ Huy
 [Picture upload to Imgur Tutorials](https://github.com/nsyncCSUS/seniorproject/wiki/%5BTuT%5D-Picture-upload-for-Imgur-and-ng-file-upload(angular-mod))
 
 [Token Authentication](https://github.com/nsyncCSUS/seniorproject/wiki/%5BTuT%5D-Token-Authentication-server-and-client-side)
+
+[MongoDB Text Searching](https://github.com/nsyncCSUS/seniorproject/wiki/%5BTUT%5D-Mongodb-Text-Searching)
