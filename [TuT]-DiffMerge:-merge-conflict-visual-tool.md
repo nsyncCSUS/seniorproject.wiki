@@ -1,11 +1,13 @@
+**Diffmerge w/ git mergetools**
+* https://sourcegear.com/diffmerge/downloads.php
+* http://coding4streetcred.com/blog/post/Configure-DiffMerge-for-Your-Git-DiffTool
 
-https://sourcegear.com/diffmerge/downloads.php
+ Note: .gitconfig in C:\Users\<Your user name>
 
+* https://www.youtube.com/watch?v=iCGrKFH2oeo
 
-http://coding4streetcred.com/blog/post/Configure-DiffMerge-for-Your-Git-DiffTool
+* 7 mins in for how to use
 
-Note: .gitconfig in C:\Users\<Your user name>
+**atom IDE [link](https://atom.io/)(Easier Method)**
 
-https://www.youtube.com/watch?v=iCGrKFH2oeo
-
-7 mins in for how to use
+https://atom.io/packages/merge-conflicts
