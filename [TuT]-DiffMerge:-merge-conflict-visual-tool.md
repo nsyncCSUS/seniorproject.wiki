@@ -10,4 +10,4 @@
 
 **atom IDE [link](https://atom.io/)(Easier Method)**
 
-https://atom.io/packages/merge-conflicts
+* https://atom.io/packages/merge-conflicts
