@@ -12,6 +12,7 @@ Huy Le
 
 [MongoDB Text Searching](https://github.com/nsyncCSUS/seniorproject/wiki/%5BTUT%5D-Mongodb-Text-Searching)
 
-Small Notes
+Small Features
+
 [Decode JWT Token With Angular 1.3](https://github.com/auth0/angular-jwt)
 [Angular 1.3 Password Matching](https://github.com/TheSharpieOne/angular-validation-match)
