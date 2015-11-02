@@ -21,7 +21,7 @@ Example
 ```
  
 
-# Doing a table join for nested data
+# Performing a table join for nested data
 In the event that you have some nested collection of data, you can use the populate() method that exists for mongoose result sets to pull that nested data into the current collection. Note however that populate only imports objects that are declared as the 'ObjectId' type and have a proper reference to an existing table.
 
 Example:
